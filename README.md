@@ -26,8 +26,8 @@ Days remaining: <span id="countdown" style="font-size:1.3em; color:#6e40c9; font
 ## Recent posts from [freeCodeCamp](https://www.freecodecamp.org/news/)
 🤖 The [`update_readme.py` script](./update_readme.py) and [`update_readme.yml` GitHub Actions workflow](.github/workflows/update_readme.yml) regularly update this list with posts about Python, JavaScript, HTML, CSS, and learning coding.
 
-1. <a href='https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/'>How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS</a> by Daria Filozop
-2. <a href='https://www.freecodecamp.org/news/localize-react-app-german-i18next/'>How to Localize a React App for German-Speaking Users with i18next</a> by Reetain Raina
+1. <a href='https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/'>How to Manage Context for Long-Running AI Agents</a> by Dami Oshun
+2. <a href='https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/'>How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance</a> by Ophy Boamah
 
 > [!NOTE]
 > This account is maintained by the GitHub Docs team for demonstration purposes.
